@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+*.db
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Testing
+.pytest_cache/
+test_agent.db
+
+# Dashboard — heavy nested dirs
+intel multimodal (dashboard_and_alert_layer)/.venv/
+intel multimodal (dashboard_and_alert_layer)/.git/
+intel multimodal (dashboard_and_alert_layer)/dashboard_and_alert_layer/dashboard/frontend/node_modules/
+intel multimodal (dashboard_and_alert_layer)/dashboard_and_alert_layer/dashboard/frontend/build/
+intel multimodal (dashboard_and_alert_layer)/dashboard_and_alert_layer/.pytest_cache/
+
+# Fusion layer — large model files & datasets
+intel multimodal (dashboard_and_alert_layer)/intel multimodal (fusion layer)/Fusion-Layer/cache/
+intel multimodal (dashboard_and_alert_layer)/intel multimodal (fusion layer)/intel multimodal (vision layer)/UBFC_rPPG/
+intel multimodal (dashboard_and_alert_layer)/intel multimodal (fusion layer)/intel multimodal (audio layer)/data/
+intel multimodal (dashboard_and_alert_layer)/intel multimodal (fusion layer)/intel multimodal (physiological layer)/data/
+
+# Fusion layer outputs (large CSVs, models)
+intel multimodal (dashboard_and_alert_layer)/intel multimodal (fusion layer)/Fusion-Layer/outputs/
+intel multimodal (dashboard_and_alert_layer)/intel multimodal (fusion layer)/Fusion-Layer/models/
+
+# Alert logs
+intel multimodal (dashboard_and_alert_layer)/dashboard_and_alert_layer/alerts/alert_log.txt
